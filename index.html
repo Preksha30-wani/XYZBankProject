@@ -65,7 +65,7 @@ button:hover{
      <br>
      <br>
         <label>Enter Customer ID:</label>
-        <input id="input" type="text" >
+        <input id="input" type="text" required >
         <br>
         <br>
         <span>
@@ -76,13 +76,16 @@ button:hover{
     <script>
         function validateData(){
             
-            const inputData=inputElement.value;        //acccess the value of input 
+            const inputData=inputElement.value;        //acccess the value of input
+            if(inputData==""){}
+            else{
             const checkID= inputData.includes("XYZ");
             if(checkID){
                 alert("Congratulations!!!\nEligible For Coupon");    //verify customer for coupon function
             }
             else{
                 alert("Not Eligible For Coupon Code :(");
+            }
             }
         }
         function couponGeneration(){
