@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ Bank</title>
+    <style>
+        body{
+            text-align:center;
+            background-image: url(image_981f192f.png);
+        }
+        nav{
+            background-color:aqua;
+            
+        }
+#hover{
+     display:inline-block;
+    cursor:pointer;
+    text-decoration:underline;
+    text-align: center;
+}
+#hover:hover{
+    font-weight:bold;
+    background-color:yellow;
+    padding: 2px 6px;
+    border-radius:4px;
+}
+#appear{
+    text-align :left;
+}
+p{
+    color:blue;
+  
+}
+button{
+    cursor:pointer;
+    color: blue;
+    text-decoration-color:white;
+   
+}
+button:hover{
+    color:green;
+     border:2px solid black;
+}
+
+
+
+    </style>
+</head>
+<body >
+    <nav>
+        <h1>WELCOME TO XYZ BANK</h1>
+    </nav>
+    <h1 id="hover">Welcome Customer!!!</h1>
+    <!-- <div id="popup">Welcome To XYZ Bank</div> -->
+     <br>
+     <div id="appear" style="display:inline-block; background-color:peachpuff">Follow the Below Steps to get Diwali Coupons:
+        <p>1) Enter Your Customer ID</p>
+        <p>2) Click on Validate Customer Button</p>
+        <p>3) Click on Register Button to hide all the above steps</p>
+     </div>
+     <br>
+     <br>
+     <button id="register">Click Here To Register</button>
+     <br>
+     <br>
+        <label>Enter Customer ID:</label>
+        <input id="input" type="text" >
+        <br>
+        <br>
+        <span>
+            <button id="validate">Validate Customer</button>
+            <button id="generate">Click Here to generate coupon</button>
+        </span>
+     
+    <script>
+        function validateData(){
+            
+            const inputData=inputElement.value;        //acccess the value of input 
+            const checkID= inputData.includes("XYZ");
+            if(checkID){
+                alert("Congratulations!!!\nEligible For Coupon");    //verify customer for coupon function
+            }
+            else{
+                alert("Not Eligible For Coupon Code :(");
+            }
+        }
+        function couponGeneration(){
+            const inputData=inputElement.value;         //access the value of input
+            const checkID= inputData.includes("XYZ");
+            if (checkID){
+                const code=Math.floor((Math.random()%10)*10000);      //generate coupon code function
+                const couponCode="XYZ-"+code;
+                alert(`Your Coupon Code is ${couponCode}`)
+            }
+            else{
+                alert("Invalid Customer ID :(")
+            }
+        }
+         
+        const tag=document.getElementById("hover");
+        tag.addEventListener("mouseover",()=>{
+            setTimeout(()=>{                             //wait for html renders the page (paint)
+            alert("Welcome To XYZ Bank :)");
+            },12);
+        })
+        const disappear=document.getElementById("appear");    
+        const register=document.getElementById("register");
+        register.addEventListener("click", ()=>{
+            disappear.style.display="none";                 //disappear steps
+        })
+       
+        const inputElement=document.getElementById("input");    //access input element only
+        const validate=document.getElementById("validate");
+        
+        validate.addEventListener("click",validateData)    //verify Customer for coupon
+
+        const generate=document.getElementById("generate");
+        generate.addEventListener("click",couponGeneration)   //generate coupon
+
+
+    </script>
+</body>
+</html>
