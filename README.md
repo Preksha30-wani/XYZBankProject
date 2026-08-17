@@ -1,12 +1,12 @@
-#This is Basic Project in HTML, CSS, and JavaScript
+# This is Basic Project in HTML, CSS, and JavaScript
 ---
-#XYZ Bank 
+# XYZ Bank 
 
 
-#DESCRIPTION
+## DESCRIPTION
 
 
-#CASE STUDY-XYZ BANK
+### CASE STUDY-XYZ BANK
 
 
 ---
@@ -14,15 +14,15 @@ Bank has decided to provide coupons to existing customers as per festival bonanz
 
 So as part of this case study existing users can retrieve Diwali coupon code and use it for further shopping.
 
-Following scenarios will be covered as part of this case study: 
+### Following scenarios will be covered as part of this case study: 
 
-**1)**Welcome user message to existing users using javascript
-
-
-**2)**On click of Register button will hide detailed steps to apply for Diwali coupons using javascript.
+- [x] Welcome user message to existing users using javaScript
 
 
-**3)**Coupon code gets generated based on customerId of user using javascript.
+- [x] On click of Register button will hide detailed steps to apply for Diwali coupons using javascript.
 
 
-**4)**All three scenarios will be demonstrated in IE, chrome and firefox browsers
+- [x] Coupon code gets generated based on customerId of user using javascript.
+
+
+- [x] All three scenarios will be demonstrated in IE, chrome and firefox browsers
